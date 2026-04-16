@@ -1,0 +1,157 @@
+asgiref
+# autobahn  # Websocket dependency - commented out
+# Automat  # Websocket dependency - commented out
+celery
+celery[redis]
+# cffi  # Websocket dependency - commented out
+# channels  # Websocket dependency - commented out
+# channels-redis  # Websocket dependency - commented out
+# constantly  # Websocket dependency - commented out
+# cryptography  # Websocket dependency - commented out
+# daphne  # Websocket dependency - commented out
+Django
+django-celery-beat
+django-cors-headers
+django-extensions
+django-filter
+django-seed
+djangorestframework
+djangorestframework-simplejwt
+drf-yasg
+Faker
+gunicorn
+# hyperlink  # Websocket dependency - commented out
+# incremental  # Websocket dependency - commented out
+# pyasn1  # Websocket dependency - commented out
+# pyasn1_modules  # Websocket dependency - commented out
+# pyOpenSSL  # Websocket dependency - commented out
+pillow
+psycopg2-binary
+PyJWT
+python-dateutil
+python-dotenv
+python-http-client
+pytz
+PyYAML
+redis  # Required for Celery broker
+reportlab
+sendgrid
+# service-identity  # Websocket dependency - commented out
+setuptools
+sqlparse
+# Twisted  # Websocket dependency - commented out
+# txaio  # Websocket dependency - commented out
+# typing_extensions  # Websocket dependency - commented out
+# zope.interface  # Websocket dependency - commented out
+
+
+
+asgiref
+attrs
+autobahn
+Automat
+cffi
+channels
+channels-redis
+chardet
+constantly
+cryptography
+daphne
+Django
+django-cors-headers
+django-extensions
+django-filter
+django-seed
+djangorestframework
+djangorestframework-simplejwt
+drf-yasg
+Faker
+gunicorn
+hyperlink
+idna
+incremental
+inflection
+Markdown
+msgpack
+packaging
+pillow
+psycopg2-binary
+pyasn1
+pyasn1_modules
+pycparser
+PyJWT
+pyOpenSSL
+python-dateutil
+python-dotenv
+python-http-client
+pytz
+PyYAML
+redis
+reportlab
+sendgrid
+service-identity
+setuptools
+six
+sqlparse
+starkbank-ecdsa
+toposort
+Twisted
+txaio
+typing_extensions
+tzdata
+uritemplate
+zope.interface
+asgiref
+attrs
+autobahn
+Automat
+cffi
+channels
+channels-redis
+constantly
+cryptography
+daphne
+Django
+django-cors-headers
+django-extensions
+django-filter
+django-seed
+djangorestframework
+djangorestframework-simplejwt
+drf-yasg
+Faker
+gunicorn
+hyperlink
+idna
+incremental
+inflection
+Markdown
+msgpack
+packaging
+pillow
+pyasn1
+pyasn1_modules
+pycparser
+PyJWT
+pyOpenSSL
+python-dateutil
+python-dotenv
+python-http-client
+pytz
+PyYAML
+redis
+reportlab
+sendgrid
+service-identity
+setuptools
+six
+sqlparse
+starkbank-ecdsa
+toposort
+Twisted
+txaio
+typing_extensions
+tzdata
+uritemplate
+zope.interface
+
